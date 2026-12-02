@@ -1,0 +1,6 @@
+{
+  "records": "Order 902. Ordered the blue kettle. Received a red mug.",
+  "anchor": "wrong item",
+  "fact": "order 902",
+  "draft": "Order 902 sent the wrong item. I ordered the blue kettle and received a red mug."
+}
